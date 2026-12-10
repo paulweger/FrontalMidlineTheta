@@ -32,14 +32,14 @@ project/
 ├── Code/                           # main analysis scripts
 │   ├── Preprocessing/
 │   │   ├── preprocessing.py        # Preprocess cleaned time-domain data
-│   │   ├── basic_calculations.py   # Basic data calculations, run before figure scripts
+│   │   └── basic_calculations.py   # Basic data calculations, run before figure scripts
 │   ├── Fig2_calc.py                # Calculate fig. 2 results
 │   ├── Fig2_plot.py                # Plot fig. 2 results
 │   ├── Fig3_calc.py                # Calculate fig. 3 results
 │   ├── Fig3_plot.py                # Plot fig. 3 results
 │   ├── Fig4_calc.py                # Calculate fig. 4 results
 │   ├── Fig4_plot.py                # Plot fig. 4 results
-│   ├── functions.py                # Helper function
+│   └── functions.py                # Helper function
 └── requirements.txt                # dependency list
 ```
 
