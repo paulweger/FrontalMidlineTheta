@@ -29,7 +29,7 @@ Depending on your system, Mayavi, PyQt, and VTK may require additional system pa
 ```text
 project/
 ├── Data/                           # place downloaded data here
-├── Code/                           # main analysis scripts
+├── Code/                           
 │   ├── Preprocessing/
 │   │   ├── preprocessing.py        # Preprocess cleaned time-domain data
 │   │   └── basic_calculations.py   # Basic data calculations, run before figure scripts
