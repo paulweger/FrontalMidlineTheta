@@ -48,7 +48,7 @@ project/
 
 ## Usage
 Run the preprocessing first, followed by basic_calculations.py, and then each file producing a figure.
-All figures will be saved automatically in the Plotting/ folder.
+All figures will be saved automatically in the Plotting folder.
 
 
 
