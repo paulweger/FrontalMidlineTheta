@@ -28,14 +28,19 @@ Depending on your system, Mayavi, PyQt, and VTK may require additional system pa
 ## Repository Structure
 ```text
 project/
-├── Data/                         # place downloaded data here
-├── Code/                         # main analysis scripts
-│   ├── Calibration_analysis.py   # Analysis of calibration data / Movement results
-│   ├── CL_analysis.py            # Analysis of closed-loop data / Error results
-│   ├── Preprocessing/            # preprocessing scripts (already run; outputs in data)
-│   └── Functions/                # helper functions for plotting, calculations, utils
-├── Plotting/                     # output figures and brain-plotting code
-└── requirements.txt              # dependency list
+├── Data/                           # place downloaded data here
+├── Code/                           # main analysis scripts
+│   ├── Preprocessing/
+│   │   ├── preprocessing.py        # Preprocess cleaned time-domain data
+│   │   ├── basic_calculations.py   # Basic data calculations, run before figure scripts
+│   ├── Fig2_calc.py                # Calculate fig. 2 results
+│   ├── Fig2_plot.py                # Plot fig. 2 results
+│   ├── Fig3_calc.py                # Calculate fig. 3 results
+│   ├── Fig3_plot.py                # Plot fig. 3 results
+│   ├── Fig4_calc.py                # Calculate fig. 4 results
+│   ├── Fig4_plot.py                # Plot fig. 4 results
+│   ├── functions.py                # Helper function
+└── requirements.txt                # dependency list
 ```
 
 
