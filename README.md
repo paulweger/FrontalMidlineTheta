@@ -7,7 +7,7 @@ This repository contains the code used to reproduce all analyses and figures fro
 ## Data
 Download the dataset here:  
 ```link
-[https://osf.io/wqsgr](https://doi.org/10.6084/m9.figshare.35276731)
+https://doi.org/10.6084/m9.figshare.35276731
 ```
 Place all downloaded files into the `Data/` folder.
 
